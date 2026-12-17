@@ -155,7 +155,7 @@ const state = {
 };
 
 const NO_LABELS = [
-  "¿SEGUR@? 🤨",
+  "¿NO,SEGURA? 🤨",
   "PIÉNSALO BIEN...",
   "ÚLTIMA OPORTUNIDAD 👀",
   "EL MULTIVERSO DICE SÍ 💚"
